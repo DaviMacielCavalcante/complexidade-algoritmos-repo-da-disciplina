@@ -1,0 +1,16 @@
+
+let v = [1,3,5,7,2,4,6,8]; 9
+
+        1         n          2*(n - 1) 
+for(let i = 0; i < v.length;    i++   ) { 
+
+   if( v[i] % 2 === 0) {   3*(n-1)
+
+      console.log(i);      (ni) 
+
+   }
+}
+
+f(n) = 9 + 1 + n + 2n - 2 + 3n - 3 + ni 
+f(n) = 10 - 5 + 6n + ni 
+f(n) = 5 + 6n + ni

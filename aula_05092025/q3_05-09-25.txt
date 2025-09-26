@@ -1,0 +1,43 @@
+Tente demonstrar matematicamente que 2n+10 >= Ω(n). Verifique o limite máximo de C para a função. 
+
+f(n) >= c * g(n) 
+f(n) = 2n + 10
+g(n) = n
+c = 2
+
+## n = 0
+
+f(n) >= c * g(n) 
+2n+10 >= 2 * n
+2*0 +10 >= 2 * 0
+10 >= 0
+
+## n = 1
+
+f(n) >= c * g(n) 
+2n+10 >= 2 * n
+2*1 + 10 >= 2 * 1
+12 >= 2
+
+## n = 2
+
+f(n) >= c * g(n) 
+2n+10 >= 2 * n
+2*2 + 10 >= 2 * 2
+14 >= 4
+
+## n = 3
+
+f(n) >= c * g(n) 
+2n+10 >= 2 * n
+2*3 + 10 >= 2 * 3
+16 >= 6
+
+## n = 4
+
+f(n) >= c * g(n) 
+2n+10 >= 2 * n
+2*4 + 10 >= 2 * 4
+18 >= 8
+
+Percebe-se que a distância numérica entre f(n) e c * g(n) se mantêm constante. Logo, para c = 2, Ω(n) é um limite assintótico inferior válido.

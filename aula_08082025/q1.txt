@@ -1,0 +1,7 @@
+let x = 0; 1
+
+x = x + 1; 2
+
+console.log(x); 1
+
+f(n)= 1 + 2 + 1 = 4
