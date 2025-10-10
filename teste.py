@@ -1,4 +1,4 @@
-from projeto_ia_1_av.graph import Graph
+from projeto_complexidade_1_av.graph import Graph
 
 def test_graph():
     # Criando o grafo
